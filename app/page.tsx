@@ -77,7 +77,7 @@ export default function Home() {
           <div className="visual-card card-front">
             <div className="visual-card-top"><span className="visual-dot" /><span>MMI HUB / 001</span></div>
             <div className="visual-big">MMI<span>.</span></div>
-            <div className="visual-card-bottom"><span>UN HUB.</span><span>PLEIN D'IDÉES.</span></div>
+            <div className="visual-card-bottom"><span>UN HUB.</span><span>PLEIN D&apos;IDÉES.</span></div>
           </div>
           <span className="visual-plus plus-one">+</span>
           <span className="visual-plus plus-two">✳</span>
@@ -89,7 +89,7 @@ export default function Home() {
           <div>
             <div className="eyebrow">LE RÉPERTOIRE</div>
             <h2>Les projets <span>de la promo.</span></h2>
-            <p>Tout ce qui peut te servir, t'aider ou simplement t'amuser.</p>
+            <p>Tout ce qui peut te servir, t&apos;aider ou simplement t&apos;amuser.</p>
           </div>
           <div className="project-count"><strong>0{projects.length}</strong><span>PROJETS<br />RÉFÉRENCÉS</span></div>
         </div>
@@ -122,14 +122,14 @@ export default function Home() {
             );
           })}
         </div>
-        <p className="add-hint">D'autres projets arrivent bientôt. <span>Le hub évolue avec la promo.</span></p>
+        <p className="add-hint">D&apos;autres projets arrivent bientôt. <span>Le hub évolue avec la promo.</span></p>
       </section>
 
       <section className="about-strip" id="apropos">
         <div className="about-symbol">M<span>.</span></div>
         <div>
-          <div className="eyebrow">MMI HUB, C'EST QUOI ?</div>
-          <h2>Un point d'entrée.<br />Des dizaines d'idées.</h2>
+          <div className="eyebrow">MMI HUB, C&apos;EST QUOI ?</div>
+          <h2>Un point d&apos;entrée.<br />Des dizaines d&apos;idées.</h2>
         </div>
         <p>
           Un portail commun pour retrouver facilement les créations de notre promo.
