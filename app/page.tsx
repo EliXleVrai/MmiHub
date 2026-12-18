@@ -128,7 +128,7 @@ export default function Home() {
       <section className="about-strip" id="apropos">
         <div className="about-symbol">M<span>.</span></div>
         <div>
-          <div className="eyebrow">MMI HUB, C'EST QUOI ?</div>
+          <div className="eyebrow">MMI HUB, C&aposEST QUOI ?</div>
           <h2>Un point d&apos;entrée.<br />Des dizaines d&apos;idées.</h2>
         </div>
         <p>
